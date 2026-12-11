@@ -115,10 +115,10 @@ NOTE: Para obtener información sobre las versiones del sistema operativo y de S
 * Soporte para RHEL:
 +
 ** Compatible: 8.9, 8.7, 8.6, 8.5 y 8.4.
-** Recomendado: 9.5, 9.4, 9.2, 9.0, 8.10 y 8.8.
+** Recomendadas: 9.4, 9.2, 9.0, 8.10 y 8.8.
 
 
-* Compatibilidad con Rocky Linux 9.5 y 8.10.
+* Compatibilidad con Rocky Linux 8.10.
 * Agrega nuevos certificados para la verificación de firmas de código.
 * Se ha añadido compatibilidad para omitir las comprobaciones de firma de código con la marca  `-skip-code-signature-check`.
 * El instalador muestra avisos cuando detecta certificados de firma de código caducados.
@@ -135,7 +135,7 @@ NOTE: Para obtener información sobre las versiones del sistema operativo y de S
 ** Recomendadas: 9.4, 9.2, 9.0, 8.10 y 8.8.
 
 
-* Compatibilidad con Rocky Linux 9.5 y 8.10.
+* Compatibilidad con Rocky Linux 8.10.
 * Compatibilidad con FIPS para RHEL y Rocky Linux.
 * Se añadieron mejoras de rendimiento para una mayor escalabilidad.
 * Se mejoraron los nombres de archivo para simplificar la configuración de los certificados firmados por PKI.
